@@ -54,15 +54,9 @@ export const Header: React.FC = () => {
           <Code className="text-primary" />
           <span>Harsh Kumar Barman</span>
         </a>
-
-        {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-6">
           {navLinks.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className="relative text-sm font-medium hover:text-primary transition-colors"
-            >
+            <a key={link.href} href={link.href} className="relative text-sm font-medium hover:text-primary transition-colors">
               {link.name}
               {activeSection === link.href && (
                 <motion.span
@@ -74,21 +68,15 @@ export const Header: React.FC = () => {
             </a>
           ))}
         </nav>
-
-        {/* Theme Toggle + Mobile Menu Button */}
         <div className="flex items-center gap-4">
-          <div className="hidden md:block">
-            <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
-          </div>
+          {/* <ThemeToggle theme={theme} toggleTheme={toggleTheme} /> */}
           <div className="md:hidden">
-            <button onClick={() => setIsOpen(!isOpen)} aria-label="Toggle menu">
-              {isOpen ? <X /> : <Menu />}
+            <button onClick={() => setIsOpen(!isOpen)} aria-label="Open menu">
+              <Menu />
             </button>
           </div>
         </div>
       </div>
-
-      {/* Mobile Menu */}
       <AnimatePresence>
         {isOpen && (
           <motion.div
@@ -112,17 +100,6 @@ export const Header: React.FC = () => {
                   {link.name}
                 </motion.a>
               ))}
-
-              {/* Theme Toggle inside menu for mobile */}
-              <motion.div
-                variants={navItemVariants}
-                initial="hidden"
-                animate="visible"
-                transition={{ delay: 0.4 }}
-                className="pt-2"
-              >
-                <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
-              </motion.div>
             </nav>
           </motion.div>
         )}
