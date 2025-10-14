@@ -96,7 +96,7 @@ export const Hero: React.FC = () => {
           </a>
 
           <a
-            href="/Harsh_Kumar_Resume.pdf"
+            href="/Harsh Kumar Resume.pdf"
             download
             className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-3 bg-gradient-to-r from-primary-light to-primary-dark text-white rounded-full font-semibold text-lg transition-all duration-500 bg-size-200 bg-pos-0 hover:bg-pos-100 transform hover:scale-105"
             style={{ backgroundSize: "200% auto" }}
