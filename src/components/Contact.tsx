@@ -60,13 +60,13 @@ export const Contact: React.FC = () => {
                 href="https://mail.google.com/mail/?view=cm&fs=1&to=harshkumarbarman97@gmail.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-3 px-6 py-3 bg-white/50 dark:bg-dark/50 backdrop-blur-sm rounded-full shadow-lg border border-white/20 hover:scale-105 transition-transform duration-300 group"
+                className="inline-flex items-center gap-2 sm:gap-3 px-4 sm:px-6 py-2.5 sm:py-3 bg-white/50 dark:bg-dark/50 backdrop-blur-sm rounded-full shadow-lg border border-white/20 hover:scale-105 transition-transform duration-300 group"
               >
                 <div className="relative flex items-center justify-center">
-                  <div className="absolute -inset-1.5 bg-gradient-to-r from-primary to-amber-400 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
-                  <Mail className="relative text-primary" size={24} />
+                  <div className="absolute -inset-1 bg-gradient-to-r from-primary to-amber-400 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
+                  <Mail className="relative text-primary w-5 h-5 sm:w-6 sm:h-6" />
                 </div>
-                <span className="relative text-lg font-medium bg-gradient-to-r from-primary to-amber-400 bg-clip-text text-transparent">
+                <span className="relative text-sm sm:text-base md:text-lg font-medium bg-gradient-to-r from-primary to-amber-400 bg-clip-text text-transparent break-all">
                   harshkumarbarman97@gmail.com
                 </span>
               </a>
