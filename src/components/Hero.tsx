@@ -44,16 +44,34 @@ export const Hero: React.FC = () => {
         viewport={{ once: true, amount: 0.5 }}
         transition={{ type: "spring", duration: 0.8 }}
       >
-        <div className="relative w-44 h-44 md:w-80 md:h-80 p-1 rounded-full">
+        <div className="relative w-24 h-24 p-1 mt-16 rounded-full">
           <div className="absolute inset-0 bg-gradient-to-r from-primary-light to-primary-dark rounded-full animate-gradient-pan" />
           <Image
             src="/profilePic.jpeg"
             alt="Profile Pic"
             fill
-            className="rounded-full object-cover border-2 border-light dark:border-dark"
+            className="rounded-full object-top object-cover border-2 border-light dark:border-dark"
           />
         </div>
       </motion.div>
+
+{/* <motion.div
+  className="block lg:hidden justify-center z-10"
+  initial={{ opacity: 0, scale: 0.8 }}
+  whileInView={{ opacity: 1, scale: 1 }}
+  viewport={{ once: true, amount: 0.5 }}
+  transition={{ type: "spring", duration: 0.8 }}
+>
+  <div className="relative w-32 h-32 md:w-56 md:h-56 p-1 rounded-full">
+    <div className="absolute inset-0 bg-gradient-to-r from-primary-light to-primary-dark rounded-full animate-gradient-pan" />
+    <Image
+      src="/profilePic.jpeg"
+      alt="Profile Pic"
+      fill
+      className="rounded-full object-cover border-2 border-light dark:border-dark"
+    />
+  </div>
+</motion.div> */}
 
       {/* Text Content */}
       <motion.div

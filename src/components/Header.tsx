@@ -45,9 +45,8 @@ export const Header: React.FC = () => {
 
   return (
     <motion.header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? 'py-2 bg-light/80 dark:bg-dark/80 backdrop-blur-lg shadow-md' : 'py-4'
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'py-2 bg-light/80 dark:bg-dark/80 backdrop-blur-lg shadow-md' : 'py-4'
+        }`}
     >
       <div className="container mx-auto px-4 flex justify-between items-center">
         <a href="#home" className="flex items-center gap-2 text-xl font-bold">
@@ -86,18 +85,26 @@ export const Header: React.FC = () => {
             className="md:hidden bg-light/95 dark:bg-dark/95 backdrop-blur-lg"
           >
             <nav className="flex flex-col items-center gap-4 py-4">
-              {navLinks.map((link, i) => (
+              {navLinks.map((link) => (
                 <motion.a
-                  key={link.href}
-                  href={link.href}
-                  onClick={() => setIsOpen(false)}
-                  className="text-lg font-medium hover:text-primary transition-colors"
-                  variants={navItemVariants}
-                  initial="hidden"
-                  animate="visible"
-                  transition={{ delay: i * 0.1 }}
-                >
+                  onClick={(e) => {
+                    e.preventDefault(); // stop default jump scroll
+                    const target = document.querySelector(link.href);
+                    setIsOpen(false); // close menu first
+                    if (target) {
+                      setTimeout(() => {
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                      }, 300); // delay for smooth menu close animation
+                    }
+                  }} key={link.href} href={link.href} className="relative text-sm font-medium hover:text-primary transition-colors">
                   {link.name}
+                  {activeSection === link.href && (
+                    <motion.span
+                      layoutId="activePill"
+                      className="absolute -bottom-2 left-0 right-0 h-0.5 bg-primary rounded-full"
+                      transition={{ type: 'spring', stiffness: 380, damping: 30 }}
+                    />
+                  )}
                 </motion.a>
               ))}
             </nav>
