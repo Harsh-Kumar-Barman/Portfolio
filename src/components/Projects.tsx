@@ -11,8 +11,8 @@ const projects = [
     description: 'DevKit is a tool for frontend developers that simplifies designing and managing components for both web and mobile applications. It streamlines workflows, helping developers build responsive and consistent interfaces more efficiently.',
     image: '/devkit.webp',
     tags: ['Nextjs', 'TypeScript', 'Tailwind CSS', 'MongoDB', 'Zustand', 'Redis', 'Node.js', 'Gemini API', 'Monaco Editor','StackBlitz\'s WebContainer','Next-Auth'],
-    github: 'https://github.com/RajGuptaVips2025/DevKit',
-    live: 'https://dev-kit-gules.vercel.app/',
+    github: 'https://github.com/Harsh-Kumar-Barman/Devkit',
+    live: 'https://devkit-murex.vercel.app/',
   },
   {
     title: 'Instagram clone',
